@@ -1,5 +1,5 @@
 # Trustworthy AI for Welding Quality Detection
-
+#Add dataset to the code file
 ## Project Overview
 
 This project implements a complete trustworthy AI system for automated welding quality detection. The system classifies welding images as either OK (acceptable quality) or KO (defective) while incorporating comprehensive trustworthiness evaluation across six key attributes.
